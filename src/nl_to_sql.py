@@ -35,6 +35,8 @@ class NLtoSQL:
                 temperature=0.1  # Lower temperature for more deterministic output
             )
             
+
+            #test
             # Extract SQL query from response
             sql_query = response.choices[0].message.content.strip().rstrip(';')
             
