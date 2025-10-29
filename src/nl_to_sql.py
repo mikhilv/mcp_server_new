@@ -36,7 +36,7 @@ class NLtoSQL:
             )
             
 
-            #test
+            #test   
             # Extract SQL query from response
             sql_query = response.choices[0].message.content.strip().rstrip(';')
             
